@@ -11,14 +11,17 @@
 - [Biomes and Features](https://github.com/GWSheridan/World-Architect/wiki/Biomes-and-Features)
 - [Structures](https://github.com/GWSheridan/World-Architect/wiki/Structures)
 - [Structure Library](https://github.com/GWSheridan/World-Architect/wiki/Structure-Library)
+- [Assembly Studio](https://github.com/GWSheridan/World-Architect/wiki/Assembly-Studio)
 - [Void and Skyblock](https://github.com/GWSheridan/World-Architect/wiki/Void-and-Skyblock)
 - [End Progression](https://github.com/GWSheridan/World-Architect/wiki/End-Progression)
 - [Environment Controls](https://github.com/GWSheridan/World-Architect/wiki/Environment-Controls)
 - [World Generation Rules](https://github.com/GWSheridan/World-Architect/wiki/World-Generation-Rules)
+- [Rule Inspector](https://github.com/GWSheridan/World-Architect/wiki/Rule-Inspector)
 
 **Servers**
 
 - [Server Setup](https://github.com/GWSheridan/World-Architect/wiki/Server-Setup)
+- [Administration Panel](https://github.com/GWSheridan/World-Architect/wiki/Administration-Panel)
 - [Multiplayer and Islands](https://github.com/GWSheridan/World-Architect/wiki/Multiplayer-and-Islands)
 - [Commands and Permissions](https://github.com/GWSheridan/World-Architect/wiki/Commands-and-Permissions)
 - [Backups and Upgrades](https://github.com/GWSheridan/World-Architect/wiki/Backups-and-Upgrades)
