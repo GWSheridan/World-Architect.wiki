@@ -6,6 +6,7 @@
 
 **World design**
 
+- [Creator Tools](https://github.com/GWSheridan/World-Architect/wiki/Creator-Tools)
 - [Terrain and Dimensions](https://github.com/GWSheridan/World-Architect/wiki/Terrain-and-Dimensions)
 - [Biomes and Features](https://github.com/GWSheridan/World-Architect/wiki/Biomes-and-Features)
 - [Structures](https://github.com/GWSheridan/World-Architect/wiki/Structures)

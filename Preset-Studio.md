@@ -21,7 +21,7 @@ In **Create New World → Customize**, configure the dimensions, then choose **P
 5. Choose **Save version**. Studio writes `config/worldarchitect/studio/<name>/<release>.zip`. Versions are immutable. Saving over an existing version fails. Use a new release to retain another version, or **Duplicate** to start a separate preset ID and library name.
 6. Choose **Export ZIP** to copy the saved version into `config/worldarchitect/exports/<name>-<release>.zip`. Existing exports are preserved. Export uses the saved version; save changes under a new release first.
 
-Use the arrows to select a library revision, then **Load version** to restore it into the Studio draft. **Apply to world** updates the new-world dimension-manager draft. Choose **Done** there to apply dimensions and world defaults. **Cancel** in the manager discards those changes. Explicitly saved library versions remain on disk.
+In 1.1, use **Browse saved presets** to search by name, title, version, author or lock status, then **Load selected** to restore a revision into the Studio draft. A changed draft prompts before replacement. **Apply to world** updates the new-world dimension-manager draft. Choose **Done** there to apply dimensions and world defaults. **Cancel** in the manager discards those changes. Explicitly saved library versions remain on disk.
 
 Applying a Studio draft transfers its generation settings for authoring and testing. Install its exported bundle to activate the manifest's lock and Structure Library policies.
 
@@ -38,7 +38,7 @@ Bundles retain manifest format 1 and the existing saved-world archive contract. 
 Copy an exported ZIP into a clean client and dedicated server's `config/worldarchitect/bundles` directory. Set the selected filename in each instance and restart:
 
 ```json
-{"format":1,"bundle":"studio-skyblock-1.0.0.zip"}
+{"format":1,"bundle":"studio-skyblock-1.1.0.zip"}
 ```
 
 Use the same World Architect version and required mods. A new client world selects the bundle automatically. A dedicated server obtains omitted preset, seed and structure-generation properties from the manifest. Editable server dimension selections go in `config/worldarchitect/world-selection.json` before creating the world. See [the bundle guide](https://github.com/GWSheridan/World-Architect/wiki/Templates-and-Bundling) for lock semantics and installation.
@@ -63,4 +63,4 @@ Administrators can use these local-file workflows:
 
 `capture` snapshots the authoring world's generation settings into a new library version. `validate` prints its dependency report. Authoring operations do not alter the running world's generation. Existing JSON drafts and `/wa_modpack export` remain supported and now share Studio validation and modular-template packaging.
 
-The [ready-to-install examples](https://github.com/GWSheridan/World-Architect/tree/v1.0.0/examples/preset-studio) include a partial preset with a bundled modular build and a fully locked multiplayer Skyblock preset.
+The [ready-to-install examples](https://github.com/GWSheridan/World-Architect/tree/v1.1.0/examples/preset-studio) include a partial preset with a bundled modular build and a fully locked multiplayer Skyblock preset.

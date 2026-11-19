@@ -4,6 +4,7 @@ Commands are checked by the server. Preset locks can restrict operations that an
 
 | Command | Purpose | Access |
 | --- | --- | --- |
+| `/wa_diagnose report` | Local versions, adapter capabilities and snapshot hashes | Permission level 3 |
 | `/wa_structure` | Library, capture, import, placement and markers | Permission level 2; bundle must allow the library |
 | `/wa_island` | Personal assignment; admin subcommands for reassignment, teams and protection | Self inspection; administration needs permission level 3 |
 | `/wa_spawn` | Spawn policies | Permission level 3 |
@@ -16,3 +17,5 @@ Commands are checked by the server. Preset locks can restrict operations that an
 See [Multiplayer and Islands](https://github.com/GWSheridan/World-Architect/wiki/Multiplayer-and-Islands) for island and spawn administration, [Structure Library](https://github.com/GWSheridan/World-Architect/wiki/Structure-Library) for capture and import, [Environment Controls](https://github.com/GWSheridan/World-Architect/wiki/Environment-Controls) for live settings, and [World Generation Rules](https://github.com/GWSheridan/World-Architect/wiki/World-Generation-Rules) for inspection commands.
 
 Generation settings remain fixed for an existing save. Starting-preset edits are applied when creating a new world.
+
+In 1.1, `/wa_structure stage`, `view3d`, `confirm` and `undo` share the library permission and bundle policy. See [Creator Tools](https://github.com/GWSheridan/World-Architect/wiki/Creator-Tools) for guarded undo and preview lifetime.
