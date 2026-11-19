@@ -67,7 +67,7 @@ Enable player block breaking, placement, and selected container protection indep
 
 Chests, trapped chests, and barrels are the default protected container types. Container protection also covers breaking those blocks. Both halves of a connected double chest must be accessible. The server checks open-container clicks again so a change of ownership or team membership can revoke an existing session, including a session opened before container protection was enabled. Set any flag to `false` to disable it. The `shared` flag applies the enabled protections to island 0. These controls govern player actions; they do not claim islands against automation or environmental damage.
 
-Administration settings live in `data/worldarchitect-administration-v1.dat`. Include that file and the island ledger in backups. The normal save records whether administration settings are required and rejects a missing file on reopening. Team reservations use allocation format 2 in the existing `worldarchitect-islands-v1.dat` file. Worlds using teams require World Architect 0.14.0 or later. The server continues to read earlier allocation files.
+Administration settings live in `data/worldarchitect-administration-v1.dat`. Include that file and the island ledger in backups. The normal save records whether administration settings are required and rejects a missing file on reopening. Team reservations use allocation format 2 in the existing `worldarchitect-islands-v1.dat` file. Versions without team-allocation support cannot open worlds using teams. The server continues to read earlier allocation files.
 
 ## Dedicated server presets
 
