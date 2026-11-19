@@ -1,6 +1,6 @@
 # World Generation Rule Engine
 
-World Architect 0.16.0 adds immutable, per-dimension generation rules to managed terrain. Open **Create New World → Customize → select a managed dimension → World Generation Rules**. Add an action, edit its conditions, and choose **Done** in both editors. Cancel discards the draft.
+Generation rules control managed terrain independently in each dimension and are saved with the world. Open **Create New World → Customize → select a managed dimension → World Generation Rules**. Add an action, edit its conditions, and choose **Done** in both editors. Cancel discards the draft.
 
 Separate pages cover identity and priority; dimensions, biomes and height; region and distance; seed and dependencies; and the action. Move up/down controls ties. Invalid rule sets disable Done and explain the problem. Saved-world generation rules cannot be edited with commands.
 
