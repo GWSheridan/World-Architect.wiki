@@ -9,6 +9,6 @@
 7. Create fresh worlds. Check allowed edits, rejected locked edits, safe spawning and persistence after a restart.
 8. Distribute the preset with matching dependencies and installation instructions. Bundle revisions are independent of the mod version.
 
-Start with the supplied [partial and full examples](Example-Presets.md). Read [Preset Studio](Preset-Studio.md), [Preset Reference](Preset-Reference.md) and [Locks and Server Enforcement](Locks-and-Server-Enforcement.md) before changing a production pack.
+Start with the supplied [partial and full examples](https://github.com/GWSheridan/World-Architect/wiki/Example-Presets). Read [Preset Studio](https://github.com/GWSheridan/World-Architect/wiki/Preset-Studio), [Preset Reference](https://github.com/GWSheridan/World-Architect/wiki/Preset-Reference) and [Locks and Server Enforcement](https://github.com/GWSheridan/World-Architect/wiki/Locks-and-Server-Enforcement) before changing a production pack.
 
 Existing worlds keep their original embedded templates, rule order, dependency versions and bundle archive. New installed defaults apply to future worlds.

@@ -10,8 +10,8 @@ level-seed=194723
 generate-structures=true
 ```
 
-Use `worldarchitect\:layered` for layered terrain. For a datapack preset, install the pack in the new world's `datapacks/` folder and set its registry ID as `level-type`. Add its file pack ID to `initial-enabled-packs`; each [example](Example-Presets.md) lists its required values.
+Use `worldarchitect\:layered` for layered terrain. For a datapack preset, install the pack in the new world's `datapacks/` folder and set its registry ID as `level-type`. Add its file pack ID to `initial-enabled-packs`; each [example](https://github.com/GWSheridan/World-Architect/wiki/Example-Presets) lists its required values.
 
-For a bundle, follow [Locks and Server Enforcement](Locks-and-Server-Enforcement.md). The manifest supplies omitted preset, seed and structure settings. Conflicting locked values stop creation. Permitted dimension edits go in `config/worldarchitect/world-selection.json` before generation.
+For a bundle, follow [Locks and Server Enforcement](https://github.com/GWSheridan/World-Architect/wiki/Locks-and-Server-Enforcement). The manifest supplies omitted preset, seed and structure settings. Conflicting locked values stop creation. Permitted dimension edits go in `config/worldarchitect/world-selection.json` before generation.
 
-Changing server properties or the installed starting preset does not rewrite an existing world's generation. Test updates on a full copy, keeping its archived bundle and provider dependencies. Read [Backups and Upgrades](Backups-and-Upgrades.md).
+Changing server properties or the installed starting preset does not rewrite an existing world's generation. Test updates on a full copy, keeping its archived bundle and provider dependencies. Read [Backups and Upgrades](https://github.com/GWSheridan/World-Architect/wiki/Backups-and-Upgrades).

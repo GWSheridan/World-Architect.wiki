@@ -16,7 +16,7 @@ Keep these files with the world:
 | `data/worldarchitect/assemblies/` | Saved Assembly Studio drafts and embedded module snapshots |
 | `generated/` | Imported structures, schematics and assembly datapack exports |
 
-Missing generation files, changed pinned resources, unsupported data versions or missing/mismatched adapters stop loading. Restore the matching files or compatible provider version; do not delete or edit the snapshot to force a load. Keep the exact original bundle available for the first upgrade of a 0.6.0 locked world, as described in [Modpack Developer Tools](Templates-and-Bundling.md).
+Missing generation files, changed pinned resources, unsupported data versions or missing/mismatched adapters stop loading. Restore the matching files or compatible provider version; do not delete or edit the snapshot to force a load. Keep the exact original bundle available for the first upgrade of a 0.6.0 locked world, as described in [Modpack Developer Tools](https://github.com/GWSheridan/World-Architect/wiki/Templates-and-Bundling).
 
 World Architect does not convert between Minecraft data formats. Keep compatible providers and datapacks with the world.
 

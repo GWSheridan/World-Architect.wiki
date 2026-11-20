@@ -1,6 +1,6 @@
 # Batch comparisons
 
-Use `tools/workbench/batch.mjs` from the source distribution to compare reviewed scenarios across World Architect versions, provider sets and seeds. It runs jobs sequentially in new disposable directories. Build the separate fixture first; it is not part of the gameplay JAR. Read [Test Workbench](Test-Workbench.md) for installation, EULA, probe and scenario details.
+Use `tools/workbench/batch.mjs` from the source distribution to compare reviewed scenarios across World Architect versions, provider sets and seeds. It runs jobs sequentially in new disposable directories. Build the separate fixture first; it is not part of the gameplay JAR. Read [Test Workbench](https://github.com/GWSheridan/World-Architect/wiki/Test-Workbench) for installation, EULA, probe and scenario details.
 
 ```text
 node tools/workbench/batch.mjs --matrix path/to/matrix.json --output build/pack-matrix --network online
@@ -29,6 +29,6 @@ An intentionally failing runtime scenario can declare `expected_status: "failed"
 
 The batch writes local `results.json` and an escaped `report.html`, plus individual job results and logs. Reports distinguish expected and actual outcomes and record fingerprints, provider inputs and generation pins. Durations include startup and validation and must not be treated as generation benchmarks. Interrupting the batch requests orderly server shutdown before the bounded fallback stops its owned process tree. Test directories are retained for investigation and never reused or deleted by the runner.
 
-Run one workbench or batch process per source checkout: the Gradle server task's generated launch arguments are shared. Stop other game/build workloads before using the separate [performance tools](Installation.md#compatibility).
+Run one workbench or batch process per source checkout: the Gradle server task's generated launch arguments are shared. Stop other game/build workloads before using the separate [performance tools](https://github.com/GWSheridan/World-Architect/wiki/Installation#compatibility).
 
 Failed jobs record a `failure_kind`: `assertion`, `error`, `timeout` or `interrupted`. The HTML report shows that type beside the outcome. An expected runtime failure needs an explicit assertion or error result and its specific evidence; stage deadlines and total-batch deadlines both remain failed tests.

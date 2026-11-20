@@ -22,7 +22,7 @@ Install datapack examples with their `pack.mcmeta` and `data/` tree. Keep bundle
 
 The [creator starters](https://github.com/GWSheridan/World-Architect/tree/v1.5.0/examples/creator-starters) provide four unlocked 1.5.0 bundles, with original non-target dimensions. The Studio examples include new 1.5.0 partial/full releases; the older ZIPs remain available for existing saves.
 
-The [Assembly Studio example](https://github.com/GWSheridan/World-Architect/tree/v1.5.0/examples/assembly-studio) shows two transformed modules on flat stone. See [Assembly Studio](Assembly-Studio.md) before replacing its templates.
+The [Assembly Studio example](https://github.com/GWSheridan/World-Architect/tree/v1.5.0/examples/assembly-studio) shows two transformed modules on flat stone. See [Assembly Studio](https://github.com/GWSheridan/World-Architect/wiki/Assembly-Studio) before replacing its templates.
 
 Version 1.3 adds [regional terrain](https://github.com/GWSheridan/World-Architect/tree/v1.5.0/examples/regional-terrain) and [procedural pools](https://github.com/GWSheridan/World-Architect/tree/v1.5.0/examples/procedural-pools). Both contain readable source definitions beside their bundles.
 

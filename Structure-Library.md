@@ -4,7 +4,7 @@ Open the world’s library with `/wa_structure`. Select a template to see its ti
 
 Library commands require the same permission as Minecraft’s `/place` command. On a dedicated server, the console can run capture, import, export, editing, and placement commands. An in-game player can open the preview and travel to a marker.
 
-In 1.1, **3D viewer** opens an orbitable template view and **Stage here** opens guarded placement. See [Creator Tools](Creator-Tools.md) for previews, server revalidation and `/wa_structure undo`.
+In 1.1, **3D viewer** opens an orbitable template view and **Stage here** opens guarded placement. See [Creator Tools](https://github.com/GWSheridan/World-Architect/wiki/Creator-Tools) for previews, server revalidation and `/wa_structure undo`.
 
 ## Use the in-game editor
 
@@ -47,7 +47,7 @@ Use a block-only schematic with at most 32 blocks per axis. Install mods that su
 
 Captures and imports preserve registered block states, sign text and its dye, glow, and wax settings, banner patterns, and chest or banner display names. Sign lines and display names are copied as plain text. Chests are placed empty. Entity data, inventories, loot assignments, and unsupported block-entity fields are discarded. Privileged or world-management blocks such as command blocks, jigsaws, and spawners are rejected.
 
-Block-only exports that meet the [Skyblock template limits](Void-and-Skyblock.md) can be imported into the island editor. Enter the local coordinates of the library marker you want to use.
+Block-only exports that meet the [Skyblock template limits](https://github.com/GWSheridan/World-Architect/wiki/Void-and-Skyblock) can be imported into the island editor. Enter the local coordinates of the library marker you want to use.
 
 ## Place a template
 
@@ -74,4 +74,4 @@ Placed blocks and supported metadata save as ordinary chunk data, independent of
 
 A marker stores the player’s feet position and facing relative to the template. Place it inside the selection with two air cells over a safe full block. Use the same origin, rotation, and mirror for both `place` and `spawn`. The server transforms the location and facing together and checks the live blocks before teleporting the player. Use `marker remove <id> <name>` to remove a marker.
 
-Combine saved templates in [Assembly Studio](Assembly-Studio.md). Modules retain captured states, rules and markers, independently of later library changes.
+Combine saved templates in [Assembly Studio](https://github.com/GWSheridan/World-Architect/wiki/Assembly-Studio). Modules retain captured states, rules and markers, independently of later library changes.

@@ -8,17 +8,17 @@ A preset's `dimensions` object is keyed by dimension ID. Each entry contains a d
 | `worldarchitect:layered` | `biome`, `profile`, optional `dimension_profile` |
 | `worldarchitect:void` | `biome`, `dimension`, optional `island`, `allow_unsafe_spawn` (default false) |
 
-Solid profiles include `generator_version`, `elevation` and `relief`. Single Block uses `material`; Layered uses `base_material`, `layers` and optional `strata`. Layers specify `material` and `depth`. Version 2 adds a `terrain` object with `landform`, optional `scale` (32–2048) and `seed_salt`. Read [Terrain and Dimensions](Terrain-and-Dimensions.md) for landforms and strata.
+Solid profiles include `generator_version`, `elevation` and `relief`. Single Block uses `material`; Layered uses `base_material`, `layers` and optional `strata`. Layers specify `material` and `depth`. Version 2 adds a `terrain` object with `landform`, optional `scale` (32–2048) and `seed_salt`. Read [Terrain and Dimensions](https://github.com/GWSheridan/World-Architect/wiki/Terrain-and-Dimensions) for landforms and strata.
 
 A dimension profile contains `min_y`, `height`, optional `adapter`, `content`, `rule_engine` and `end_progression`. Its range must match the dimension type and use 16-block alignment. Adapter bindings specify the exact dimension ID and version.
 
-`content` supports `biomes`, `biome_scale` (16–1024, default 128), `biome_seed` (default 0), `ores`, `decorations`, `caves`, `sea`, `structures` and `native_features`. Lists default to empty. Height ranges must fit the dimension, and feature biomes must be enabled. Read [Biomes and Features](Biomes-and-Features.md) for behaviour and the [content codecs](https://github.com/GWSheridan/World-Architect/blob/v1.5.0/src/main/java/com/gwsheridan/worldarchitect/config/ContentProfile.java) for field-level bounds/defaults.
+`content` supports `biomes`, `biome_scale` (16–1024, default 128), `biome_seed` (default 0), `ores`, `decorations`, `caves`, `sea`, `structures` and `native_features`. Lists default to empty. Height ranges must fit the dimension, and feature biomes must be enabled. Read [Biomes and Features](https://github.com/GWSheridan/World-Architect/wiki/Biomes-and-Features) for behaviour and the [content codecs](https://github.com/GWSheridan/World-Architect/blob/v1.5.0/src/main/java/com/gwsheridan/worldarchitect/config/ContentProfile.java) for field-level bounds/defaults.
 
-An island specifies `template`, `origin_y`, `spacing` (64–4096, multiple of 16, default 128) and `personal_slots` (0–4095, default 0). Personal allocations require Overworld Skyblock. An empty Overworld requires a safe island or explicit unsafe spawning. See [Void and Skyblock](Void-and-Skyblock.md).
+An island specifies `template`, `origin_y`, `spacing` (64–4096, multiple of 16, default 128) and `personal_slots` (0–4095, default 0). Personal allocations require Overworld Skyblock. An empty Overworld requires a safe island or explicit unsafe spawning. See [Void and Skyblock](https://github.com/GWSheridan/World-Architect/wiki/Void-and-Skyblock).
 
-`end_progression: {"version":1,"mode":"vanilla_arena"}` enables the native central arena. Omit the field for the previous disabled policy. [End Progression](End-Progression.md) describes the reservation and requirements.
+`end_progression: {"version":1,"mode":"vanilla_arena"}` enables the native central arena. Omit the field for the previous disabled policy. [End Progression](https://github.com/GWSheridan/World-Architect/wiki/End-Progression) describes the reservation and requirements.
 
-The manifest declares format, preset ID, title, description, author, release, lock, world options, editable dimensions/features/options, required mods and Structure Library permission. Use the complete [example manifests](Example-Presets.md) as a starting point, then validate them in Studio. [World Generation Rules](World-Generation-Rules.md) documents ordered actions and filters.
+The manifest declares format, preset ID, title, description, author, release, lock, world options, editable dimensions/features/options, required mods and Structure Library permission. Use the complete [example manifests](https://github.com/GWSheridan/World-Architect/wiki/Example-Presets) as a starting point, then validate them in Studio. [World Generation Rules](https://github.com/GWSheridan/World-Architect/wiki/World-Generation-Rules) documents ordered actions and filters.
 
 ## Field details
 

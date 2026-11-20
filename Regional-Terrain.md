@@ -10,9 +10,9 @@ Version 3 requires a solid base landform. Floating Islands cannot be a regional 
 
 The JSON `profile` keeps its elevation, relief and `terrain` fields, sets `generator_version` to `3`, and adds a `terrain_regions` list. Each region contains `name`, `mask` (`rectangle` or `circle`), `min_x`, `min_z`, `max_x`, `max_z`, `elevation`, `relief` and `terrain`. Optional fields are `priority`, `transition` and `biome`. See the [regional example](https://github.com/GWSheridan/World-Architect/tree/v1.5.0/examples/regional-terrain) for a complete preset.
 
-Region heights are sampled independently from coordinates and the world seed. They do not read neighbouring chunks. The preview shows base terrain and stored biome choices before features, structures and ticking changes. [World Generation Rules](World-Generation-Rules.md) can further change the generated result.
+Region heights are sampled independently from coordinates and the world seed. They do not read neighbouring chunks. The preview shows base terrain and stored biome choices before features, structures and ticking changes. [World Generation Rules](https://github.com/GWSheridan/World-Architect/wiki/World-Generation-Rules) can further change the generated result.
 
-In 1.4, rule conditions can reference these region names as geometric masks or priority winners. Boundaries are inclusive and independent of feathered height/biome weights. Duplicate or reorder regions through **History / organize**; ties still use earlier list order. Removing or renaming a region referenced by a rule makes the draft invalid until its references are updated. Existing saved profiles retain their original names and generation. See [Draft History](Draft-History.md) and [shared-region rules](World-Generation-Rules.md).
+In 1.4, rule conditions can reference these region names as geometric masks or priority winners. Boundaries are inclusive and independent of feathered height/biome weights. Duplicate or reorder regions through **History / organize**; ties still use earlier list order. Removing or renaming a region referenced by a rule makes the draft invalid until its references are updated. Existing saved profiles retain their original names and generation. See [Draft History](https://github.com/GWSheridan/World-Architect/wiki/Draft-History) and [shared-region rules](https://github.com/GWSheridan/World-Architect/wiki/World-Generation-Rules).
 
 ## Polygon outlines
 
@@ -22,4 +22,4 @@ Polygons may be convex or concave. Use 3–64 unique vertices in perimeter order
 
 Polygon profiles opt into **generator version 4**. Rectangle/circle-only profiles retain version 3 and their original encoding. The base and regional landforms must remain solid. Polygon edges and vertices are inclusive; transition height weights feather inward using the nearest edge. Priority winners use geometric containment independently of feathering. Biomes retain the four-block grid and transition threshold described above. Named rules and Inspector overlays use the same evaluator.
 
-See the [polygon example](https://github.com/GWSheridan/World-Architect/tree/v1.5.0/examples/polygon-regions) and [site inspector](Structure-Site-Inspector.md).
+See the [polygon example](https://github.com/GWSheridan/World-Architect/tree/v1.5.0/examples/polygon-regions) and [site inspector](https://github.com/GWSheridan/World-Architect/wiki/Structure-Site-Inspector).
