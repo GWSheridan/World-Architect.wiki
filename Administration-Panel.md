@@ -12,7 +12,7 @@ The panel uses the existing server commands and data files. Every change is stag
 
 ## Spawning
 
-**Spawns** sets or clears administrative overrides for initial, respawn and portal events. Supported kinds are fixed coordinates, personal island, team island, a library marker and a generated module marker. Structure IDs, module names, markers and transformations retain the [spawn policy rules](https://github.com/GWSheridan/World-Architect/wiki/Multiplayer-and-Islands).
+**Spawns** sets or clears administrative overrides for initial, respawn and portal events. Supported kinds are fixed coordinates, personal island, team island, a library marker and a generated module marker. Structure IDs, module names, markers and transformations retain the [spawn policy rules](Multiplayer-and-Islands.md).
 
 Safe destinations, personal respawn precedence, existing saved generation rules and modpack locks still apply. A confirmation cannot bypass those checks. Clearing an override restores the existing fallback behaviour.
 
@@ -22,6 +22,6 @@ Safe destinations, personal respawn precedence, existing saved generation rules 
 
 Changing ownership, teams or protection rechecks open containers. Players who lose access have the menu closed before further interaction. Operator bypasses and double-chest checks retain their existing behaviour. The panel never transfers or clears inventory contents.
 
-Administration settings, scoreboard teams and island reservations persist through restart. They remain separate from immutable generation snapshots. Include all of them in [complete-world backups](https://github.com/GWSheridan/World-Architect/wiki/Backups-and-Upgrades).
+Administration settings, scoreboard teams and island reservations persist through restart. They remain separate from immutable generation snapshots. Include all of them in [complete-world backups](Backups-and-Upgrades.md).
 
 The lists show up to 128 reservations or teams per page. Views expire after ten minutes and the server retains at most 32 administrator views. Reopen or refresh the panel when a view expires.

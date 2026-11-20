@@ -19,12 +19,12 @@ Commands are checked by the server. Preset locks can restrict operations that an
 | `/wa_preset` | Preset authoring and export | Permission level 3; authoring also needs developer mode |
 | `/wa_modpack` | Bundle information and export | Export needs administrator permission and developer mode |
 
-See [Multiplayer and Islands](https://github.com/GWSheridan/World-Architect/wiki/Multiplayer-and-Islands) for island and spawn administration, [Structure Library](https://github.com/GWSheridan/World-Architect/wiki/Structure-Library) for capture and import, [Environment Controls](https://github.com/GWSheridan/World-Architect/wiki/Environment-Controls) for live settings, and [World Generation Rules](https://github.com/GWSheridan/World-Architect/wiki/World-Generation-Rules) for inspection commands.
+See [Multiplayer and Islands](Multiplayer-and-Islands.md) for island and spawn administration, [Structure Library](Structure-Library.md) for capture and import, [Environment Controls](Environment-Controls.md) for live settings, and [World Generation Rules](World-Generation-Rules.md) for inspection commands.
 
 Generation settings remain fixed for an existing save. Starting-preset edits are applied when creating a new world.
 
-In 1.1, `/wa_structure stage`, `view3d`, `confirm` and `undo` share the library permission and bundle policy. See [Creator Tools](https://github.com/GWSheridan/World-Architect/wiki/Creator-Tools) for guarded undo and preview lifetime.
+In 1.1, `/wa_structure stage`, `view3d`, `confirm` and `undo` share the library permission and bundle policy. See [Creator Tools](Creator-Tools.md) for guarded undo and preview lifetime.
 
-Assembly edits use a server session token and serial. Administration changes require a current view token and one-use confirmation. Direct command requests receive the same permission and lock checks as the GUI. See [Assembly Studio](https://github.com/GWSheridan/World-Architect/wiki/Assembly-Studio) and [Administration Panel](https://github.com/GWSheridan/World-Architect/wiki/Administration-Panel).
+Assembly edits use a server session token and serial. Administration changes require a current view token and one-use confirmation. Direct command requests receive the same permission and lock checks as the GUI. See [Assembly Studio](Assembly-Studio.md) and [Administration Panel](Administration-Panel.md).
 
-Workbench scenario exports recheck developer mode, current level-4 permission, the owner’s session token and the saved bundle fingerprint. Losing permission while the editor is open prevents further exports. Draft history retains the same command/session checks as ordinary assembly edits. See [Draft History](https://github.com/GWSheridan/World-Architect/wiki/Draft-History) and [Test Workbench](https://github.com/GWSheridan/World-Architect/wiki/Test-Workbench).
+Workbench scenario exports recheck developer mode, current level-4 permission, the owner’s session token and the saved bundle fingerprint. Losing permission while the editor is open prevents further exports. Draft history retains the same command/session checks as ordinary assembly edits. See [Draft History](Draft-History.md) and [Test Workbench](Test-Workbench.md).

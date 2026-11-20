@@ -14,7 +14,7 @@ The map samples a fixed 48 × 48 grid. Choose a rule, pan or zoom, and use **Coo
 
 Green means the displayed condition passes; red means it fails. Cyan marks the native End arena, where custom generation actions are excluded. Separate-filter views intentionally omit the other conditions. Biomes are sampled at the inspected Y.
 
-![Rule Inspector showing a completed biome-condition map](https://raw.githubusercontent.com/GWSheridan/World-Architect/v1.5.0/docs/wiki/images/rule-inspector.png)
+![Rule Inspector showing a completed biome-condition map](images/rule-inspector.png)
 
 This example has no biome restriction, so its biome filter passes across the sampled area.
 
@@ -26,4 +26,4 @@ Shadow warnings are conservative: they identify a later material rule only when 
 
 The inspector samples at most 64 cells per tick with a soft 3 ms time budget. Sampling pauses when another screen is open. Invalid graphs and excessive work budgets remain reviewable, but combined coverage and coordinate explanations are disabled until the draft validates.
 
-See [World Generation Rules](https://github.com/GWSheridan/World-Architect/wiki/World-Generation-Rules) for authoring and [End Progression](https://github.com/GWSheridan/World-Architect/wiki/End-Progression) for the reserved arena.
+See [World Generation Rules](World-Generation-Rules.md) for authoring and [End Progression](End-Progression.md) for the reserved arena.

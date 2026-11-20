@@ -10,4 +10,4 @@ Spacing and separation are measured in chunks. Spacing must be 4–128; separati
 
 Modular structures combine named templates at offsets with optional seeded rotation. Assemblies support up to 16 modules, 96 blocks per axis and 65,536 occupied cells, with `terrain_adaptation: none`. The entire assembly must pass its placement conditions. A rule filter or End arena overlap rejects the assembly as a whole.
 
-Read [Structure Library](https://github.com/GWSheridan/World-Architect/wiki/Structure-Library) for capture, imports, markers and generation exports. [Example Presets](https://github.com/GWSheridan/World-Architect/wiki/Example-Presets) includes complete modular datapacks. Saved worlds check their original structure definitions and required native templates when opened.
+Read [Structure Library](Structure-Library.md) for capture, imports, markers and generation exports. [Example Presets](Example-Presets.md) includes complete modular datapacks. Saved worlds check their original structure definitions and required native templates when opened.
