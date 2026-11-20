@@ -1,6 +1,6 @@
 # Creator tools
 
-These controls are included in World Architect 1.3.0. Use matching 1.3 versions on clients and dedicated servers. Existing saved worlds keep their generation settings.
+These controls are included in World Architect 1.5.0. Use matching 1.5 versions on clients and dedicated servers. Existing saved worlds keep their generation settings.
 
 ## Start a world
 
@@ -62,3 +62,11 @@ History retains at most ten operations per author with a shared 32 MiB accountin
 Level 3 administrators can run `/wa_diagnose report`. It writes a local JSON file under `config/worldarchitect/diagnostics/`. Reports contain platform/mod versions, dimension and adapter capabilities, live dependency matches and SHA-256 hashes of generation files. Player identities, addresses, credentials, absolute paths and raw seeds are excluded. No report is uploaded automatically. A world that fails protection during loading must be diagnosed from its startup error before this command becomes available.
 
 Use [Assembly Studio](https://github.com/GWSheridan/World-Architect/wiki/Assembly-Studio) to combine templates into complete modular structures, [Rule Inspector](https://github.com/GWSheridan/World-Architect/wiki/Rule-Inspector) for condition maps and explanations, and [Administration Panel](https://github.com/GWSheridan/World-Architect/wiki/Administration-Panel) for confirmed server changes.
+
+## Draft authoring history
+
+Preset Studio, regional terrain, rules, Assembly Studio and workbench scenarios now have bounded history and explicit interrupted-draft recovery. See [Draft History](https://github.com/GWSheridan/World-Architect/wiki/Draft-History) for the difference between editor Undo/Redo and the manual placement undo described above. Neither changes immutable world generation.
+
+## Terrain and structure tools in 1.5
+
+Use the regional editor for polygon outlines and vertex history. Assembly settings now include placement anchors and per-module water collision rules; pool connections also accept up/down shafts. The [site inspector](https://github.com/GWSheridan/World-Architect/wiki/Structure-Site-Inspector) explains a saved preset's base-terrain placement decisions on an authoring server without creating chunks. It does not certify later generation effects.

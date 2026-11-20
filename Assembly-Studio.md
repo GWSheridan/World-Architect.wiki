@@ -15,7 +15,7 @@ Limits are 16 modules, 96 blocks per axis and 65,536 occupied cells. Each source
 
 Modules contain captured templates, block states, permitted decorative metadata and markers. Changing or deleting a library source later does not change an assembly. To take a newer source revision, remove that module and add it again. Rotation and mirroring transform states and marker directions together. Preview colours identify block types; the preview does not display block textures or container contents.
 
-![Two transformed modules and their safe markers](https://raw.githubusercontent.com/GWSheridan/World-Architect/v1.3.0/docs/wiki/images/assembly-studio.png)
+![Two transformed modules and their safe markers](https://raw.githubusercontent.com/GWSheridan/World-Architect/v1.5.0/docs/wiki/images/assembly-studio.png)
 
 ## Export for new worlds
 
@@ -36,3 +36,17 @@ Back up drafts with the complete world. Exporting a revised assembly affects new
 Version 1.3 adds [Procedural Pools](https://github.com/GWSheridan/World-Architect/wiki/Procedural-Pools) for seeded branching layouts. Static assemblies retain their existing definition and placement path.
 
 Preset exports read the live dimension registry, including mod-added dimensions outside the selected starting preset. Replacing a modded dimension still requires its registered adapter to support Single Block terrain.
+
+## History and interrupted sessions
+
+Use **History / organize** for Undo/Redo, module duplication and module ordering. Pool choices can also be reordered from their diagnostics menu. Completed edits write a separate recovery document. Reopening after a disconnect requires an explicit Restore/Discard choice; a newer saved revision is never overwritten by old recovery. Histories share the existing server memory budget, and edits keep current permission/token/serial/revision checks. See [Draft History](https://github.com/GWSheridan/World-Architect/wiki/Draft-History) and [constrained pools](https://github.com/GWSheridan/World-Architect/wiki/Procedural-Pools).
+
+## Placement anchors and water
+
+In 1.5, **Settings → Placement anchor** offers `legacy`, `surface`, `seabed` and `fixed`. Legacy omits the new setting and preserves the original ocean-floor anchor. Surface uses the first free base world-surface height, including fluids; seabed uses the base ocean-floor height. Fixed uses its exact Y value. The existing height offset is added once. Every occupied cell must still fit its dimension and template rules.
+
+An explicit definition uses, for example, `"placement": {"version": 1, "mode": "fixed", "fixed_y": 100}`. Surface/seabed anchors omit `fixed_y` or set it to zero. Static assemblies anchor their existing origin; format-3 pools anchor their root module.
+
+**Settings → Selected module collision** changes that module's captured rule without editing the library source. `air` remains the default. `matching` additionally accepts identical existing states without block entities. `air_or_water` accepts air and actual source/flowing water blocks; it never permits lava, waterlogged solid blocks or containers. Empty template spaces remain wet. A submerged spawn marker is still unsafe and rejects placement.
+
+Anchors do not fill foundations, excavate rooms or reshape the landscape. Use the [site inspector](https://github.com/GWSheridan/World-Architect/wiki/Structure-Site-Inspector) to understand rejected sites and the [coastal example](https://github.com/GWSheridan/World-Architect/tree/v1.5.0/examples/terrain-anchors) for water placement.

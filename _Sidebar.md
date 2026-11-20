@@ -7,12 +7,14 @@
 **World design**
 
 - [Creator Tools](https://github.com/GWSheridan/World-Architect/wiki/Creator-Tools)
+- [Draft History](https://github.com/GWSheridan/World-Architect/wiki/Draft-History)
 - [Terrain and Dimensions](https://github.com/GWSheridan/World-Architect/wiki/Terrain-and-Dimensions)
 - [Regional Terrain](https://github.com/GWSheridan/World-Architect/wiki/Regional-Terrain)
 - [Biomes and Features](https://github.com/GWSheridan/World-Architect/wiki/Biomes-and-Features)
 - [Structures](https://github.com/GWSheridan/World-Architect/wiki/Structures)
 - [Structure Library](https://github.com/GWSheridan/World-Architect/wiki/Structure-Library)
 - [Assembly Studio](https://github.com/GWSheridan/World-Architect/wiki/Assembly-Studio)
+- [Structure Site Inspector](https://github.com/GWSheridan/World-Architect/wiki/Structure-Site-Inspector)
 - [Procedural Pools](https://github.com/GWSheridan/World-Architect/wiki/Procedural-Pools)
 - [Void and Skyblock](https://github.com/GWSheridan/World-Architect/wiki/Void-and-Skyblock)
 - [End Progression](https://github.com/GWSheridan/World-Architect/wiki/End-Progression)
@@ -35,6 +37,7 @@
 - [Modpack Quick Start](https://github.com/GWSheridan/World-Architect/wiki/Modpack-Quick-Start)
 - [Preset Studio](https://github.com/GWSheridan/World-Architect/wiki/Preset-Studio)
 - [Test Workbench](https://github.com/GWSheridan/World-Architect/wiki/Test-Workbench)
+- [Batch Testing](https://github.com/GWSheridan/World-Architect/wiki/Batch-Testing)
 - [Preset Reference](https://github.com/GWSheridan/World-Architect/wiki/Preset-Reference)
 - [Locks and Server Enforcement](https://github.com/GWSheridan/World-Architect/wiki/Locks-and-Server-Enforcement)
 - [Templates and Bundling](https://github.com/GWSheridan/World-Architect/wiki/Templates-and-Bundling)
