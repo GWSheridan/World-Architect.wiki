@@ -10,8 +10,4 @@ Start with [Installation](https://github.com/GWSheridan/World-Architect/wiki/Ins
 
 Existing worlds keep the generation settings they were created with. Changes to a preset affect future worlds. Read [Backups and Upgrades](https://github.com/GWSheridan/World-Architect/wiki/Backups-and-Upgrades) before updating a server.
 
-New in 1.4: [draft history and recovery](https://github.com/GWSheridan/World-Architect/wiki/Draft-History), shared [terrain-region rules](https://github.com/GWSheridan/World-Architect/wiki/World-Generation-Rules), constrained [procedural pools](https://github.com/GWSheridan/World-Architect/wiki/Procedural-Pools), in-game [scenario authoring](https://github.com/GWSheridan/World-Architect/wiki/Test-Workbench) and [batch comparisons](https://github.com/GWSheridan/World-Architect/wiki/Batch-Testing). These guides cover 1.6.0; earlier releases remain available.
-
-New in 1.5: polygon [region outlines](https://github.com/GWSheridan/World-Architect/wiki/Regional-Terrain), surface/seabed/fixed [assembly anchors](https://github.com/GWSheridan/World-Architect/wiki/Assembly-Studio), [vertical pools](https://github.com/GWSheridan/World-Architect/wiki/Procedural-Pools) and the read-only [structure site inspector](https://github.com/GWSheridan/World-Architect/wiki/Structure-Site-Inspector).
-
-The 1.6 candidate adds composite regions, structure foundations, captured themes and variants, and batch site finding. The live wiki and latest public release remain on 1.5 until publication.
+New in 1.6: combine named [terrain regions](https://github.com/GWSheridan/World-Architect/wiki/Regional-Terrain), add [foundations and weighted themes](https://github.com/GWSheridan/World-Architect/wiki/Assembly-Studio) to generated structures, and [search native structure sites](https://github.com/GWSheridan/World-Architect/wiki/Structure-Site-Inspector). Earlier releases remain available on the releases page.

@@ -14,7 +14,7 @@ Choose a managed solid-terrain dimension and an assembly selected in that dimens
 
 The view shows the assembled geometry, gold spawn markers, cyan connection endpoints and a base-terrain cross-section through the centre Z. The report records the resolved origins, water intersections, source fingerprint and the native candidate chunk for that placement region.
 
-![A vertical assembly, its markers and the terrain section](https://raw.githubusercontent.com/GWSheridan/World-Architect/refs/heads/release/1.6.0/docs/wiki/images/structure-site-inspector.png)
+![A vertical assembly, its markers and the terrain section](https://raw.githubusercontent.com/GWSheridan/World-Architect/refs/tags/v1.6.0/docs/wiki/images/structure-site-inspector.png)
 
 An **eligible** result means the production planner accepted the base-terrain geometry. It does not promise an automatic start: native candidate selection, earlier template rules, End reservations, other structures, features and later ticking remain authoritative. A **rejected** result explains the first failed check. An **incomplete** result has no placement decision; retry or simplify the sample. Use the [test workbench](https://github.com/GWSheridan/World-Architect/wiki/Test-Workbench) to check actual generated chunks.
 
