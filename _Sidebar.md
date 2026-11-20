@@ -7,6 +7,7 @@
 **World design**
 
 - [Creator Tools](https://github.com/GWSheridan/World-Architect/wiki/Creator-Tools)
+- [Draft History](https://github.com/GWSheridan/World-Architect/wiki/Draft-History)
 - [Terrain and Dimensions](https://github.com/GWSheridan/World-Architect/wiki/Terrain-and-Dimensions)
 - [Regional Terrain](https://github.com/GWSheridan/World-Architect/wiki/Regional-Terrain)
 - [Biomes and Features](https://github.com/GWSheridan/World-Architect/wiki/Biomes-and-Features)
@@ -35,6 +36,7 @@
 - [Modpack Quick Start](https://github.com/GWSheridan/World-Architect/wiki/Modpack-Quick-Start)
 - [Preset Studio](https://github.com/GWSheridan/World-Architect/wiki/Preset-Studio)
 - [Test Workbench](https://github.com/GWSheridan/World-Architect/wiki/Test-Workbench)
+- [Batch Testing](https://github.com/GWSheridan/World-Architect/wiki/Batch-Testing)
 - [Preset Reference](https://github.com/GWSheridan/World-Architect/wiki/Preset-Reference)
 - [Locks and Server Enforcement](https://github.com/GWSheridan/World-Architect/wiki/Locks-and-Server-Enforcement)
 - [Templates and Bundling](https://github.com/GWSheridan/World-Architect/wiki/Templates-and-Bundling)

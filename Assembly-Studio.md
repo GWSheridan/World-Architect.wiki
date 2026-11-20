@@ -15,7 +15,7 @@ Limits are 16 modules, 96 blocks per axis and 65,536 occupied cells. Each source
 
 Modules contain captured templates, block states, permitted decorative metadata and markers. Changing or deleting a library source later does not change an assembly. To take a newer source revision, remove that module and add it again. Rotation and mirroring transform states and marker directions together. Preview colours identify block types; the preview does not display block textures or container contents.
 
-![Two transformed modules and their safe markers](https://raw.githubusercontent.com/GWSheridan/World-Architect/v1.3.0/docs/wiki/images/assembly-studio.png)
+![Two transformed modules and their safe markers](https://raw.githubusercontent.com/GWSheridan/World-Architect/v1.4.0/docs/wiki/images/assembly-studio.png)
 
 ## Export for new worlds
 
@@ -36,3 +36,7 @@ Back up drafts with the complete world. Exporting a revised assembly affects new
 Version 1.3 adds [Procedural Pools](https://github.com/GWSheridan/World-Architect/wiki/Procedural-Pools) for seeded branching layouts. Static assemblies retain their existing definition and placement path.
 
 Preset exports read the live dimension registry, including mod-added dimensions outside the selected starting preset. Replacing a modded dimension still requires its registered adapter to support Single Block terrain.
+
+## History and interrupted sessions
+
+Use **History / organize** for Undo/Redo, module duplication and module ordering. Pool choices can also be reordered from their diagnostics menu. Completed edits write a separate recovery document. Reopening after a disconnect requires an explicit Restore/Discard choice; a newer saved revision is never overwritten by old recovery. Histories share the existing server memory budget, and edits keep current permission/token/serial/revision checks. See [Draft History](https://github.com/GWSheridan/World-Architect/wiki/Draft-History) and [constrained pools](https://github.com/GWSheridan/World-Architect/wiki/Procedural-Pools).
