@@ -63,7 +63,7 @@ Administrators can use these local-file workflows:
 
 `capture` snapshots the authoring world's generation settings into a new library version. `validate` prints its dependency report. Authoring operations do not alter the running world's generation. Existing JSON drafts and `/wa_modpack export` remain supported and now share Studio validation and modular-template packaging.
 
-The [ready-to-install examples](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/preset-studio) include a partial preset with a bundled modular build and a fully locked multiplayer Skyblock preset.
+The [ready-to-install examples](https://github.com/GWSheridan/World-Architect/tree/v1.7.0/examples/preset-studio) include a partial preset with a bundled modular build and a fully locked multiplayer Skyblock preset.
 
 ## Draft history and workbench export
 
@@ -73,7 +73,7 @@ Use **History / recovery** for completed draft actions and interrupted-session r
 
 Save and validate a parent revision, then choose **Tools / help → Derive from saved preset**. Select its saved version and choose a child library name and release. Studio pins the parent's preset ID, release and exact archive SHA-256. The child receives all effective generation settings and embedded resources. A changed or missing parent archive is refused while deriving; no existing revision is overwritten.
 
-Use **Inherited preset report** to inspect the pinned ancestry, policy and effective override paths. **Edit inherited override** accepts a JSON pointer, a JSON value and an optional remove operation. A pointer such as `/dimensions/minecraft:overworld/generator/profile/material` addresses one field. Escape a literal `~` as `~0` and `/` as `~1`. Object paths must already exist up to their final field; array edits address existing numeric indexes. Overrides validate before changing the draft. Normal dimension editors remain available within the inherited policy.
+Use **Inherited preset report** to inspect the pinned ancestry, policy and effective override paths. **Edit inherited override** accepts a JSON pointer, a JSON value and an optional remove operation. A pointer such as `/dimensions/minecraft:overworld/generator/profile/material` addresses one field. Escape a literal `~` as `~0` and `/` as `~1`. Object paths must already exist up to their final field; array edits address existing numeric indexes. Overrides validate before changing the draft. Use the normal dimension editors for a base preset or where an installed child permits edits. For a derived Studio draft, use its inherited override tool, then validate and save that child before exporting. Applying a draft selects generation for testing; install its exported bundle to activate its locks.
 
 A child may tighten its parent's locks but cannot broaden an edit scope, remove an inherited mod dependency or re-enable a disabled Structure Library. Locked world options remain fixed. Every embedded resource inherited from a locked parent is byte-pinned, including resources used by editable dimensions; add new resources for new structures instead of rewriting a pinned file. An unlocked parent permits generation changes and records its ancestry without imposing generation locks.
 
@@ -86,4 +86,4 @@ Dedicated authoring commands use the same validation:
 /wa_preset override <child> <release> <new_release> "<json_pointer>" <json_value>
 ```
 
-Both require administrator permission and developer mode. `override` saves a new immutable child version. See the [reusable Skyblock examples](https://github.com/GWSheridan/World-Architect/tree/release/1.7.0/examples/reusable-presets) for a base, a partially locked child and a fully locked child with bundled island templates and native End progression.
+Both require administrator permission and developer mode. `override` saves a new immutable child version. See the [reusable Skyblock examples](https://github.com/GWSheridan/World-Architect/tree/v1.7.0/examples/reusable-presets) for a base, a partially locked child and a fully locked child with bundled island templates and native End progression.
