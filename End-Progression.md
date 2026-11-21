@@ -12,7 +12,7 @@ The reservation controls generation; players can build and break blocks there no
 
 Void and Skyblock authors can enable the mode explicitly. The native arena replaces any starting template inside its reservation; configured empty terrain continues outside. Leave it off when the End must remain completely empty.
 
-![End dimension controls with Dragon fight enabled](https://raw.githubusercontent.com/GWSheridan/World-Architect/refs/tags/v1.7.0/docs/wiki/images/end-progression.png)
+![End dimension controls with Dragon fight enabled](https://raw.githubusercontent.com/wiki/GWSheridan/World-Architect/images/end-progression.png)
 
 ## Presets
 

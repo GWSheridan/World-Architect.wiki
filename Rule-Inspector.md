@@ -14,7 +14,7 @@ The map samples a fixed 48 × 48 grid. Choose a rule, pan or zoom, and use **Coo
 
 Green means the displayed condition passes; red means it fails. Cyan marks the native End arena, where custom generation actions are excluded. Separate-filter views intentionally omit the other conditions. Biomes are sampled at the inspected Y.
 
-![Rule Inspector showing a completed biome-condition map](https://raw.githubusercontent.com/GWSheridan/World-Architect/refs/tags/v1.7.0/docs/wiki/images/rule-inspector.png)
+![Rule Inspector showing a completed biome-condition map](https://raw.githubusercontent.com/wiki/GWSheridan/World-Architect/images/rule-inspector.png)
 
 This example has no biome restriction, so its biome filter passes across the sampled area.
 

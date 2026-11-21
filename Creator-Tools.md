@@ -1,6 +1,8 @@
 # Creator tools
 
-These controls are included in World Architect 1.5.0. Use matching 1.5 versions on clients and dedicated servers. Existing saved worlds keep their generation settings.
+**Modpack Builder** guides a detached project through dimensions, island types, server policies, locks and export. **Island Studio** provides native block-model and slice previews, capture/import, markers, transforms and starter contents. Both share draft history and interrupted-draft recovery. See the [modpack workflow](https://github.com/GWSheridan/World-Architect/wiki/Modpack-Quick-Start) and [island guide](https://github.com/GWSheridan/World-Architect/wiki/Void-and-Skyblock).
+
+These controls are included in World Architect 1.8.0. Use matching 1.8 versions on clients and dedicated servers. Existing saved worlds keep their generation settings.
 
 ## Start a world
 

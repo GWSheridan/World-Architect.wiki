@@ -15,7 +15,7 @@ Limits are 16 modules, 96 blocks per axis and 65,536 occupied cells. Each source
 
 Modules contain captured templates, block states, permitted decorative metadata and markers. Changing or deleting a library source later does not change an assembly. To take a newer source revision, remove that module and add it again. Rotation and mirroring transform states and marker directions together. Preview colours identify block types; the preview does not display block textures or container contents.
 
-![Two transformed modules and their safe markers](https://raw.githubusercontent.com/GWSheridan/World-Architect/refs/tags/v1.7.0/docs/wiki/images/assembly-studio.png)
+![Two transformed modules and their safe markers](https://raw.githubusercontent.com/wiki/GWSheridan/World-Architect/images/assembly-studio.png)
 
 ## Export for new worlds
 
