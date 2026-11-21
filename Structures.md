@@ -10,7 +10,7 @@ Spacing and separation are measured in chunks. Spacing must be 4–128; separati
 
 Modular structures combine named templates at offsets with optional seeded rotation. Assemblies support up to 16 modules, 96 blocks per axis and 65,536 occupied cells, with `terrain_adaptation: none`. The entire assembly must pass its placement conditions. A rule filter or End arena overlap rejects the assembly as a whole.
 
-Read [Structure Library](Structure-Library.md) for capture, imports, markers and generation exports. [Example Presets](Example-Presets.md) includes complete modular datapacks. Saved worlds check their original structure definitions and required native templates when opened.
+Read [Structure Library](https://github.com/GWSheridan/World-Architect/wiki/Structure-Library) for capture, imports, markers and generation exports. [Example Presets](https://github.com/GWSheridan/World-Architect/wiki/Example-Presets) includes complete modular datapacks. Saved worlds check their original structure definitions and required native templates when opened.
 
 ## Structure districts in 1.7
 
@@ -22,4 +22,4 @@ A region restriction applies to every occupied template, support and clearance c
 
 District rules require `content.version: 2`. A structure entry adds `"district": {"group": "village", "exclusion": "settlements", "weight": 3, "min_distance": 12, "region": "mainland"}`. Omit `region` for unrestricted terrain. District membership belongs in the dimension's selected structures, rather than a rule-engine template action. Content without districts retains version 1 and its old encoding; older releases refuse version 2.
 
-Use [Site Inspector](Structure-Site-Inspector.md) and bounded site searches to check candidates before installing the pack. See the [district example](https://github.com/GWSheridan/World-Architect/tree/release/1.7.0/examples/structure-districts). New settings affect new worlds; existing saves retain their original placement definitions.
+Use [Site Inspector](https://github.com/GWSheridan/World-Architect/wiki/Structure-Site-Inspector) and bounded site searches to check candidates before installing the pack. See the [district example](https://github.com/GWSheridan/World-Architect/tree/release/1.7.0/examples/structure-districts). New settings affect new worlds; existing saves retain their original placement definitions.

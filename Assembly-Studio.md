@@ -4,7 +4,7 @@ Assembly Studio combines saved structure templates into a modular structure. Ope
 
 ## Build an assembly
 
-1. Capture or import each source template through the [structure library](Structure-Library.md). Set its placement rules and safe spawn markers before adding it.
+1. Capture or import each source template through the [structure library](https://github.com/GWSheridan/World-Architect/wiki/Structure-Library). Set its placement rules and safe spawn markers before adding it.
 2. Choose **New draft** and enter an assembly ID such as `my_pack:watchtower` and a registered biome ID.
 3. Choose **Add module**, select a saved template, and give the module a unique name. Set its local offsets, rotation and mirror.
 4. Add the remaining modules. Use the arrows to orbit the complete voxel preview. Gold points show transformed spawn markers. Select the module name to review its source revision, placement rules and dependencies.
@@ -15,7 +15,7 @@ Limits are 16 modules, 96 blocks per axis and 65,536 occupied cells. Each source
 
 Modules contain captured templates, block states, permitted decorative metadata and markers. Changing or deleting a library source later does not change an assembly. To take a newer source revision, remove that module and add it again. Rotation and mirroring transform states and marker directions together. Preview colours identify block types; the preview does not display block textures or container contents.
 
-![Two transformed modules and their safe markers](images/assembly-studio.png)
+![Two transformed modules and their safe markers](https://raw.githubusercontent.com/wiki/GWSheridan/World-Architect/images/assembly-studio.png)
 
 ## Export for new worlds
 
@@ -23,7 +23,7 @@ Modules contain captured templates, block states, permitted decorative metadata 
 
 **Export preset** creates a validated bundle in `config/worldarchitect/exports/`. Choose an unused export ID, target dimension, release and seed. The selected dimension becomes flat stone with the assembly enabled. Other dimension profiles are retained. A compatible native End keeps its central dragon arena. Modded dimensions require a compatible Single Block adapter. The export includes the definition and captured resources; supplying mods and dimension datapacks must still be installed.
 
-Exports are inert files. They do not install resources or change the world where you authored them. Existing export files and preset revisions cannot be overwritten. Install a bundle through the [modpack configuration](Modpack-Quick-Start.md), then restart before creating a new world.
+Exports are inert files. They do not install resources or change the world where you authored them. Existing export files and preset revisions cannot be overwritten. Install a bundle through the [modpack configuration](https://github.com/GWSheridan/World-Architect/wiki/Modpack-Quick-Start), then restart before creating a new world.
 
 ## Multiple authors and saved worlds
 
@@ -33,13 +33,13 @@ Editing sessions expire after 30 minutes without an action. Save before leaving.
 
 Back up drafts with the complete world. Exporting a revised assembly affects new worlds; existing saves continue using their pinned definitions and templates.
 
-Version 1.3 adds [Procedural Pools](Procedural-Pools.md) for seeded branching layouts. Static assemblies retain their existing definition and placement path.
+Version 1.3 adds [Procedural Pools](https://github.com/GWSheridan/World-Architect/wiki/Procedural-Pools) for seeded branching layouts. Static assemblies retain their existing definition and placement path.
 
 Preset exports read the live dimension registry, including mod-added dimensions outside the selected starting preset. Replacing a modded dimension still requires its registered adapter to support Single Block terrain.
 
 ## History and interrupted sessions
 
-Use **History / organize** for Undo/Redo, module duplication and module ordering. Pool choices can also be reordered from their diagnostics menu. Completed edits write a separate recovery document. Reopening after a disconnect requires an explicit Restore/Discard choice; a newer saved revision is never overwritten by old recovery. Histories share the existing server memory budget, and edits keep current permission/token/serial/revision checks. See [Draft History](Draft-History.md) and [constrained pools](Procedural-Pools.md).
+Use **History / organize** for Undo/Redo, module duplication and module ordering. Pool choices can also be reordered from their diagnostics menu. Completed edits write a separate recovery document. Reopening after a disconnect requires an explicit Restore/Discard choice; a newer saved revision is never overwritten by old recovery. Histories share the existing server memory budget, and edits keep current permission/token/serial/revision checks. See [Draft History](https://github.com/GWSheridan/World-Architect/wiki/Draft-History) and [constrained pools](https://github.com/GWSheridan/World-Architect/wiki/Procedural-Pools).
 
 ## Placement anchors and water
 
@@ -49,7 +49,7 @@ An explicit definition uses, for example, `"placement": {"version": 1, "mode": "
 
 **Settings → Selected module collision** changes that module's captured rule without editing the library source. `air` remains the default. `matching` additionally accepts identical existing states without block entities. `air_or_water` accepts air and actual source/flowing water blocks; it never permits lava, waterlogged solid blocks or containers. Empty template spaces remain wet. A submerged spawn marker is still unsafe and rejects placement.
 
-Anchors set the starting height. Use the [site inspector](Structure-Site-Inspector.md) to understand rejected sites and the [coastal example](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/terrain-anchors) for water placement.
+Anchors set the starting height. Use the [site inspector](https://github.com/GWSheridan/World-Architect/wiki/Structure-Site-Inspector) to understand rejected sites and the [coastal example](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/terrain-anchors) for water placement.
 
 ## Foundations and clearance
 

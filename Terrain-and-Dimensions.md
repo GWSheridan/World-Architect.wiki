@@ -19,4 +19,4 @@ The [advanced terrain example](https://github.com/GWSheridan/World-Architect/tre
 
 In datapack JSON, set `generator_version` to `2` and add a `terrain` object with `landform`, optional `scale` (32–2048), and optional `seed_salt`. Add Layered `strata` to the same profile. Existing saves retain their stored generator version, materials, and seed.
 
-For coordinate masks, priority and feathered height transitions, see [Regional Terrain](Regional-Terrain.md). It is an opt-in version 3 profile for new worlds.
+For coordinate masks, priority and feathered height transitions, see [Regional Terrain](https://github.com/GWSheridan/World-Architect/wiki/Regional-Terrain). It is an opt-in version 3 profile for new worlds.

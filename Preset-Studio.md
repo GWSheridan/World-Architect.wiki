@@ -41,7 +41,7 @@ Copy an exported ZIP into a clean client and dedicated server's `config/worldarc
 {"format":1,"bundle":"studio-skyblock-1.4.0.zip"}
 ```
 
-Use the same World Architect version and required mods. A new client world selects the bundle automatically. A dedicated server obtains omitted preset, seed and structure-generation properties from the manifest. Editable server dimension selections go in `config/worldarchitect/world-selection.json` before creating the world. See [the bundle guide](Templates-and-Bundling.md) for lock semantics and installation.
+Use the same World Architect version and required mods. A new client world selects the bundle automatically. A dedicated server obtains omitted preset, seed and structure-generation properties from the manifest. Editable server dimension selections go in `config/worldarchitect/world-selection.json` before creating the world. See [the bundle guide](https://github.com/GWSheridan/World-Architect/wiki/Templates-and-Bundling) for lock semantics and installation.
 
 Client controls and final creation validation enforce the same policy as the dedicated server. Full locks fix generation, including island layouts. Partial locks permit only listed dimensions, feature groups and world options. World name, difficulty, game mode and gameplay rules remain available. Developer authoring commands require both administrator permission and developer mode; normal installed instances expose no authoring operations.
 
@@ -67,7 +67,7 @@ The [ready-to-install examples](https://github.com/GWSheridan/World-Architect/tr
 
 ## Draft history and workbench export
 
-Use **History / recovery** for completed draft actions and interrupted-session recovery. Immutable saved releases remain separate from history. Save and validate the current draft before choosing **Workbench** to author a fingerprinted scenario for that exact revision. See [Draft History](Draft-History.md) and [Test Workbench](Test-Workbench.md).
+Use **History / recovery** for completed draft actions and interrupted-session recovery. Immutable saved releases remain separate from history. Save and validate the current draft before choosing **Workbench** to author a fingerprinted scenario for that exact revision. See [Draft History](https://github.com/GWSheridan/World-Architect/wiki/Draft-History) and [Test Workbench](https://github.com/GWSheridan/World-Architect/wiki/Test-Workbench).
 
 ## Reusable base presets in 1.7
 
