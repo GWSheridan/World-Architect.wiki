@@ -14,13 +14,13 @@ Choose a managed solid-terrain dimension and an assembly selected in that dimens
 
 The view shows the assembled geometry, gold spawn markers, cyan connection endpoints and a base-terrain cross-section through the centre Z. The report records the resolved origins, water intersections, source fingerprint and the native candidate chunk for that placement region.
 
-![A vertical assembly, its markers and the terrain section](https://raw.githubusercontent.com/GWSheridan/World-Architect/refs/tags/v1.6.0/docs/wiki/images/structure-site-inspector.png)
+![A vertical assembly, its markers and the terrain section](images/structure-site-inspector.png)
 
-An **eligible** result means the production planner accepted the base-terrain geometry. It does not promise an automatic start: native candidate selection, earlier template rules, End reservations, other structures, features and later ticking remain authoritative. A **rejected** result explains the first failed check. An **incomplete** result has no placement decision; retry or simplify the sample. Use the [test workbench](https://github.com/GWSheridan/World-Architect/wiki/Test-Workbench) to check actual generated chunks.
+An **eligible** result means the production planner accepted the base-terrain geometry. It does not promise an automatic start: native candidate selection, earlier template rules, End reservations, other structures, features and later ticking remain authoritative. A **rejected** result explains the first failed check. An **incomplete** result has no placement decision; retry or simplify the sample. Use the [test workbench](Test-Workbench.md) to check actual generated chunks.
 
 Each request has a cooperative 500 ms sampling budget. Work uses one background worker with a bounded queue. A newer request cancels its predecessor, closing cancels the session, and old results cannot replace a newer view. Sessions expire after thirty minutes, with at most sixteen authors and a shared estimated 64 MiB working budget. Current permissions, pack policy, session token, request serial and saved source fingerprint are checked on the server. Reports and previews are not uploaded automatically.
 
-See [Assembly Studio](https://github.com/GWSheridan/World-Architect/wiki/Assembly-Studio), [Procedural Pools](https://github.com/GWSheridan/World-Architect/wiki/Procedural-Pools), [Regional Terrain](https://github.com/GWSheridan/World-Architect/wiki/Regional-Terrain) and [World Generation Rules](https://github.com/GWSheridan/World-Architect/wiki/World-Generation-Rules).
+See [Assembly Studio](Assembly-Studio.md), [Procedural Pools](Procedural-Pools.md), [Regional Terrain](Regional-Terrain.md) and [World Generation Rules](World-Generation-Rules.md).
 
 ## Find several sites
 

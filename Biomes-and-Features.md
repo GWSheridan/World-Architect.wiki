@@ -21,7 +21,7 @@ These editors configure World Architect's generation pipeline. Native tree featu
 
 The supported native structure IDs are `minecraft:desert_pyramid`, `minecraft:jungle_pyramid`, `minecraft:swamp_hut`, and `minecraft:end_city`. They retain native generation, pieces, biome checks, and `/locate structure` support. Choose a compatible biome and suitable terrain in the destination dimension, and keep Minecraft's **Generate Structures** option enabled.
 
-To generate a desert pyramid in the End, choose a flat sandstone Single Block profile for the End. In **Features & Structures → Biomes**, enter `minecraft:desert`. Under **Structures**, add `minecraft:desert_pyramid` and choose its spacing and separation. Enable **Dragon fight** to keep a native central arena; see [End progression](https://github.com/GWSheridan/World-Architect/wiki/End-Progression).
+To generate a desert pyramid in the End, choose a flat sandstone Single Block profile for the End. In **Features & Structures → Biomes**, enter `minecraft:desert`. Under **Structures**, add `minecraft:desert_pyramid` and choose its spacing and separation. Enable **Dragon fight** to keep a native central arena; see [End progression](End-Progression.md).
 
 The [dedicated-server demo](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/features-and-structures) includes a desert pyramid in the End, a Nether lava sea, and an Overworld with gold in forests, amethyst decorations at Y 57 in plains, and dry caves.
 

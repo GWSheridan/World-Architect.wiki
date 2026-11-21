@@ -10,4 +10,4 @@ Nested **Done/Apply** commits a child editor into its parent draft. **Cancel** d
 
 Assembly operations always check the current player's permissions, session token, edit serial and saved revision. Two authors cannot use history to overwrite each other's newer disk revision. A save advances the revision; subsequent Undo edits a new draft against that saved revision. Generation settings, archived bundles, placed blocks and existing chunks are not changed by draft history.
 
-See [Assembly Studio](https://github.com/GWSheridan/World-Architect/wiki/Assembly-Studio), [Preset Studio](https://github.com/GWSheridan/World-Architect/wiki/Preset-Studio), [Regional Terrain](https://github.com/GWSheridan/World-Architect/wiki/Regional-Terrain) and [Test Workbench](https://github.com/GWSheridan/World-Architect/wiki/Test-Workbench).
+See [Assembly Studio](Assembly-Studio.md), [Preset Studio](Preset-Studio.md), [Regional Terrain](Regional-Terrain.md) and [Test Workbench](Test-Workbench.md).

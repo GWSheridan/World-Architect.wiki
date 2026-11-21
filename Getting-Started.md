@@ -11,4 +11,4 @@
 
 The normal Minecraft seed field controls seeded terrain. **World Architect** and **World Architect · Layered** are shortcuts with their respective starting terrain; both open the manager.
 
-Use [Preset Studio](https://github.com/GWSheridan/World-Architect/wiki/Preset-Studio) to save a setup for another world. Explicitly saved versions remain in the library when you cancel a new-world draft.
+Use [Preset Studio](Preset-Studio.md) to save a setup for another world. Explicitly saved versions remain in the library when you cancel a new-world draft.

@@ -8,17 +8,17 @@ A preset's `dimensions` object is keyed by dimension ID. Each entry contains a d
 | `worldarchitect:layered` | `biome`, `profile`, optional `dimension_profile` |
 | `worldarchitect:void` | `biome`, `dimension`, optional `island`, `allow_unsafe_spawn` (default false) |
 
-Solid profiles include `generator_version`, `elevation` and `relief`. Single Block uses `material`; Layered uses `base_material`, `layers` and optional `strata`. Layers specify `material` and `depth`. Version 2 adds a `terrain` object with `landform`, optional `scale` (32–2048) and `seed_salt`. Read [Terrain and Dimensions](https://github.com/GWSheridan/World-Architect/wiki/Terrain-and-Dimensions) for landforms and strata.
+Solid profiles include `generator_version`, `elevation` and `relief`. Single Block uses `material`; Layered uses `base_material`, `layers` and optional `strata`. Layers specify `material` and `depth`. Version 2 adds a `terrain` object with `landform`, optional `scale` (32–2048) and `seed_salt`. Read [Terrain and Dimensions](Terrain-and-Dimensions.md) for landforms and strata.
 
 A dimension profile contains `min_y`, `height`, optional `adapter`, `content`, `rule_engine` and `end_progression`. Its range must match the dimension type and use 16-block alignment. Adapter bindings specify the exact dimension ID and version.
 
-`content` supports `biomes`, `biome_scale` (16–1024, default 128), `biome_seed` (default 0), `ores`, `decorations`, `caves`, `sea`, `structures` and `native_features`. Lists default to empty. Height ranges must fit the dimension, and feature biomes must be enabled. Read [Biomes and Features](https://github.com/GWSheridan/World-Architect/wiki/Biomes-and-Features) for behaviour and the [content codecs](https://github.com/GWSheridan/World-Architect/blob/v1.5.0/src/main/java/com/gwsheridan/worldarchitect/config/ContentProfile.java) for field-level bounds/defaults.
+`content` supports `biomes`, `biome_scale` (16–1024, default 128), `biome_seed` (default 0), `ores`, `decorations`, `caves`, `sea`, `structures` and `native_features`. Lists default to empty. Height ranges must fit the dimension, and feature biomes must be enabled. Read [Biomes and Features](Biomes-and-Features.md) for behaviour and the [content codecs](https://github.com/GWSheridan/World-Architect/blob/v1.5.0/src/main/java/com/gwsheridan/worldarchitect/config/ContentProfile.java) for field-level bounds/defaults.
 
-An island specifies `template`, `origin_y`, `spacing` (64–4096, multiple of 16, default 128) and `personal_slots` (0–4095, default 0). Personal allocations require Overworld Skyblock. An empty Overworld requires a safe island or explicit unsafe spawning. See [Void and Skyblock](https://github.com/GWSheridan/World-Architect/wiki/Void-and-Skyblock).
+An island specifies `template`, `origin_y`, `spacing` (64–4096, multiple of 16, default 128) and `personal_slots` (0–4095, default 0). Personal allocations require Overworld Skyblock. An empty Overworld requires a safe island or explicit unsafe spawning. See [Void and Skyblock](Void-and-Skyblock.md).
 
-`end_progression: {"version":1,"mode":"vanilla_arena"}` enables the native central arena. Omit the field for the previous disabled policy. [End Progression](https://github.com/GWSheridan/World-Architect/wiki/End-Progression) describes the reservation and requirements.
+`end_progression: {"version":1,"mode":"vanilla_arena"}` enables the native central arena. Omit the field for the previous disabled policy. [End Progression](End-Progression.md) describes the reservation and requirements.
 
-The manifest declares format, preset ID, title, description, author, release, lock, world options, editable dimensions/features/options, required mods and Structure Library permission. Use the complete [example manifests](https://github.com/GWSheridan/World-Architect/wiki/Example-Presets) as a starting point, then validate them in Studio. [World Generation Rules](https://github.com/GWSheridan/World-Architect/wiki/World-Generation-Rules) documents ordered actions and filters.
+The manifest declares format, preset ID, title, description, author, release, lock, world options, editable dimensions/features/options, required mods and Structure Library permission. Use the complete [example manifests](Example-Presets.md) as a starting point, then validate them in Studio. [World Generation Rules](World-Generation-Rules.md) documents ordered actions and filters.
 
 ## Field details
 
@@ -39,8 +39,12 @@ Solid terrain elevation is −2032–2028 and relief is 0–80, further constrai
 
 ## Bundle manifest
 
-Required keys are `format` (1), `preset`, `title`, `description`, `author`, `release`, `lock` and `options`. The preset ID uses a non-Minecraft namespace. Title is 1–80 characters, description up to 512, and author 1–64. Release names are 1–40 characters using letters, digits, dots, underscores or hyphens, beginning with a letter or digit.
+Required keys are `format` (1 for ordinary bundles, 2 for inherited bundles), `preset`, `title`, `description`, `author`, `release`, `lock` and `options`. The preset ID uses a non-Minecraft namespace. Title is 1–80 characters, description up to 512, and author 1–64. Release names are 1–40 characters using letters, digits, dots, underscores or hyphens, beginning with a letter or digit.
 
 Optional keys are `editable_dimensions` (empty, up to 128), `editable_features` (empty), `editable_options` (empty), `required_mods` (empty, up to 256) and `allow_structure_library` (true). Edit lists belong only to partial locks; a partial lock must allow at least one edit. Give a dimension either whole-dimension permission or feature permissions.
 
 Feature categories are `biomes`, `ores`, `decorations`, `caves`, `fluids`, `structures` and `native_features`. The Minecraft `options` object and editable world-option names use `seed`, `generate_structures` and `bonus_chest`. Use Studio to produce a validated manifest and review its dependency report before release.
+
+In 1.7, corridor profiles explicitly use generator version 6; see [Regional Terrain](Regional-Terrain.md). Structure districts add `content.version: 2` and per-structure `district` settings; see [Structures](Structures.md). All older profile encodings remain supported.
+
+Inherited bundle format 2 adds `inheritance` with `parents` (preset/release/SHA-256 identities), `policy` (the immediate parent's lock, options, edit scopes, mods and library permission), `baseline` (its effective preset JSON) and `resource_hashes` (embedded resource paths to SHA-256). Ancestry is flattened, not recursively nested. Studio derives this metadata from a validated saved parent and compiles a complete child export. See [Preset Studio](Preset-Studio.md) for bounds and policy enforcement.

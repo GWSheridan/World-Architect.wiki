@@ -22,7 +22,7 @@ Install datapack examples with their `pack.mcmeta` and `data/` tree. Keep bundle
 
 The [creator starters](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/creator-starters) provide four unlocked 1.6.0 bundles, with original non-target dimensions. The Studio examples include 1.6.0 partial/full releases; the older ZIPs remain available for existing saves.
 
-The [Assembly Studio example](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/assembly-studio) shows two transformed modules on flat stone. See [Assembly Studio](https://github.com/GWSheridan/World-Architect/wiki/Assembly-Studio) before replacing its templates.
+The [Assembly Studio example](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/assembly-studio) shows two transformed modules on flat stone. See [Assembly Studio](Assembly-Studio.md) before replacing its templates.
 
 Version 1.3 adds [regional terrain](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/regional-terrain) and [procedural pools](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/procedural-pools). Both contain readable source definitions beside their bundles.
 
@@ -31,3 +31,5 @@ The 1.4 examples add [shared-region conditions](https://github.com/GWSheridan/Wo
 The 1.5 distribution contains fifteen current bundles. New examples cover [polygon regions](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/polygon-regions), [coastal anchors](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/terrain-anchors), a ladder-connected [vertical tower](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/vertical-pools), and a fully [locked archipelago](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/locked-archipelago) with personal islands, native End progression and separate polygon highlands.
 
 The 1.6.0 release has eighteen current bundles, adding [composite regions](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/composite-regions), a [foundation platform](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/structure-foundations) and a [themed platform](https://github.com/GWSheridan/World-Architect/tree/v1.6.0/examples/structure-themes). Earlier versions remain intact.
+
+The 1.7 candidate contains 23 bundles. It adds [corridor regions](https://github.com/GWSheridan/World-Architect/tree/release/1.7.0/examples/corridor-regions), weighted [structure districts](https://github.com/GWSheridan/World-Architect/tree/release/1.7.0/examples/structure-districts), and [reusable Skyblock presets](https://github.com/GWSheridan/World-Architect/tree/release/1.7.0/examples/reusable-presets): a pinned base, a partially locked child and a fully locked child. Their readable source trees are included. Install the child alone with its required mods; inheritance does not require a parent archive at runtime.
