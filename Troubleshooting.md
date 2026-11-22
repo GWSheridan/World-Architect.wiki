@@ -2,7 +2,7 @@
 
 ## Missing world type
 
-Check the Minecraft, NeoForge and Java versions and this instance's `mods/` folder. Restart after adding a JAR. Preset bundles belong in `config/worldarchitect/bundles/`.
+Check the Minecraft, NeoForge and Java versions and this instance's `mods/` folder. Restart after adding a JAR. Preset bundles belong in `config/worldsunwritten/bundles/`.
 
 ## A dimension cannot be replaced
 
@@ -22,7 +22,7 @@ Check for a safe floor and two air blocks above the marker. Clear obstructions o
 
 ## No dragon in the custom End
 
-The world must have been created with [End progression](https://github.com/GWSheridan/World-Architect/wiki/End-Progression) enabled or use Original Generation. Existing custom End saves and imported presets with no policy keep their previous disabled behaviour. Players must be near the arena for the native controller to run.
+The world must have been created with [End progression](https://github.com/GWSheridan/Worlds-Unwritten/wiki/End-Progression) enabled or use Original Generation. Existing custom End saves and imported presets with no policy keep their previous disabled behaviour. Players must be near the arena for the native controller to run.
 
 ## Gateway travel refused
 
