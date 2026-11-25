@@ -1,6 +1,6 @@
 # Backups and upgrades
 
-Stop the server and copy the **complete world directory** before changing mods. Replace the Worlds Unwritten JAR while keeping compatible Minecraft, NeoForge, provider mods and datapacks. Reopen the copied world first. Existing saves retain their original generation profiles; editing a starting preset changes future worlds.
+Stop the server and copy the **complete world directory** before changing mods. Keep the existing loader and use compatible versions of Minecraft, provider mods and datapacks. Reopen the copied world first. Existing saves retain their original generation profiles. Editing a starting preset changes future worlds.
 
 Keep these files with the world:
 
@@ -16,7 +16,7 @@ Keep these files with the world:
 | `data/worldsunwritten/assemblies/` | Saved Assembly Studio drafts and embedded module snapshots |
 | `generated/` | Imported structures, schematics and assembly datapack exports |
 
-Missing generation files, changed pinned resources, unsupported data versions or missing/mismatched adapters stop loading. Restore the matching files or compatible provider version; do not delete or edit the snapshot to force a load. Keep the exact original bundle available for the first upgrade of a 0.6.0 locked world, as described in [Modpack Developer Tools](https://github.com/GWSheridan/Worlds-Unwritten/wiki/Templates-and-Bundling).
+Missing generation files, changed pinned resources, unsupported data versions or missing/mismatched adapters stop loading. Restore the matching files or compatible provider version; do not delete or edit the snapshot to force a load. Keep the exact original bundle available for the first upgrade of a 0.6.0 locked world, as described in [Modpack Developer Tools](Templates-and-Bundling.md).
 
 Worlds Unwritten does not convert between Minecraft data formats. Keep compatible providers and datapacks with the world.
 
@@ -24,7 +24,7 @@ Pack authors should also back up the instance’s `config/worldsunwritten/` dire
 
 ## Upgrading to Worlds Unwritten 2.0
 
-Stop the server, make a complete backup, remove the previous mod JAR and install `Worlds-Unwritten-2.1.0.jar`. Install the same version on every client. Do not install the old and new JAR together.
+Stop the server, make a complete backup, and replace the previous mod JAR with the new JAR for the same loader. Install the same version on every client. See [Installation](Installation.md) for the JAR names.
 
 The primary mod ID, commands and new-world data namespace are `worldsunwritten`. The included legacy support module retains `worldarchitect` and its 1.9 API dependency contract for existing saves and API 1 add-ons. It is part of the same JAR.
 

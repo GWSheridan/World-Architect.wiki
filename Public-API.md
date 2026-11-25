@@ -1,14 +1,18 @@
 # Public extension API 1
 
-Worlds Unwritten 2.1.0 supports Minecraft 26.3, NeoForge 26.3.0.103 and Java 25. Compile against the distributed JAR; declare a required NeoForge dependency on Worlds Unwritten. Call `WorldsUnwrittenApi.requireVersion(1)` in your mod constructor. A different API contract fails during mod construction, before a world opens.
+Compile against the Worlds Unwritten JAR for your loader and declare a required dependency on the mod. Call `WorldsUnwrittenApi.requireVersion(1)` during initialization. An unsupported API version fails before a world opens. See [Installation](Installation.md) for the supported Minecraft and loader versions.
 
-The supported surface is `com.gwsheridan.worldsunwritten.api` plus the data types listed below. Other implementation packages, mixins, generator implementation classes, client screens and low-level file writers are internal even when Java visibility is public. API 1 additions retain existing method signatures and codec defaults. Breaking changes require a new API version. Minecraft/NeoForge upgrades may require recompilation; API 1 is not a promise of binary compatibility across game versions.
+The supported surface is `com.gwsheridan.worldsunwritten.api` plus the data types listed below. Other implementation packages, mixins, generator implementation classes, client screens and low-level file writers are internal even when Java visibility is public. API 1 additions retain existing method signatures and codec defaults. Breaking changes require a new API version. Minecraft and loader upgrades may require recompilation. API 1 does not guarantee binary compatibility across game versions.
 
 ## Registration and dimensions
 
-Register on **both physical sides**, during the mod constructor, with NeoForge `DeferredRegister`. Attach the deferred register to the **mod event bus**. Worlds Unwritten creates its three adapter registries during `NewRegistryEvent`; consumers must not register values manually after registry freeze. See the official [registry lifecycle](https://docs.neoforged.net/docs/concepts/registries/) and [event buses](https://docs.neoforged.net/docs/concepts/events/).
+Register providers on both physical sides before the registries freeze. The adapter types and registry IDs are shared across loaders.
 
-| Extension | DeferredRegister key | Entry ID |
+- On NeoForge, attach a `DeferredRegister` to your mod event bus. Worlds Unwritten creates its registries during `NewRegistryEvent`. See the [NeoForge registry guide](https://docs.neoforged.net/docs/concepts/registries/).
+- On Forge, use `DeferredRegister` or `RegisterEvent` with the same registry keys. See the [Forge registry guide](https://docs.minecraftforge.net/en/latest/concepts/registries/).
+- On Fabric, declare Worlds Unwritten as a dependency and add a `worldsunwritten:adapters` entrypoint to `fabric.mod.json`. It accepts a `Runnable` class or a reference such as `example.ModAdapters::register`. Worlds Unwritten invokes it once when its registries are ready. Use `Registry.register` with the adapter registry from `BuiltInRegistries.REGISTRY`. The callback may run before your own `main` entrypoint, so leave lookups of other registered content to the adapter methods.
+
+| Extension | Registry key | Entry ID |
 | --- | --- | --- |
 | Dimension | `DimensionAdapterRegistry.KEY` | Exact dimension ID |
 | Structure | `StructureAdapters.KEY` | Exact native `STRUCTURE_TYPE` ID |
@@ -26,7 +30,7 @@ adapters.register("crystal", () -> new FeatureAdapter() {
 adapters.register(modBus);
 ```
 
-`DimensionAdapter.inspect` reads the original stem and offers replacement modes and an optional registered biome. Original Generation remains available. Empty modes disable replacements. [Terrain and Dimensions](https://github.com/GWSheridan/Worlds-Unwritten/wiki/Terrain-and-Dimensions) explains profile selection. `DimensionProfile.AdapterBinding` stores the exact dimension ID and positive version. Discovery reads the selected preset and `LEVEL_STEM` registry; no hardcoded list is required.
+`DimensionAdapter.inspect` reads the original stem and offers replacement modes and an optional registered biome. Original Generation remains available. Empty modes disable replacements. [Terrain and Dimensions](Terrain-and-Dimensions.md) explains profile selection. `DimensionProfile.AdapterBinding` stores the exact dimension ID and positive version. Discovery reads the selected preset and `LEVEL_STEM` registry; no hardcoded list is required.
 
 `supportsPortalPolicies()` defaults to false. Override it only if every custom portal route calls `EnvironmentApi.canEnter(destination, entity)` before teleporting. This enables portal controls for that dimension; the declaration does not automatically intercept third-party teleports. Native Overworld/Nether/End entry is already integrated. Changing portal support may invalidate saved environment settings.
 
@@ -36,7 +40,7 @@ A `StructureAdapter` declares a positive `version()` and pure `supports(Structur
 
 `StructureTemplates.modular(JsonObject, HolderLookup.Provider)` decodes a detached `worldsunwritten:modular` definition, checks size/overlap/rules/markers and validates metadata. It never inserts entries into a live registry. `StructureTemplates.read(CompoundTag, registries)` reads and sanitizes a detached native template: decorative supported metadata survives; inventories, commands and unsupported data are removed or rejected. Neither method places blocks.
 
-Supported template data: `NativeTemplate`/`Cell`, `TemplateRules`, `TemplatePlacement`; `ModularStructure` supports `CODEC`, `validateTemplates`, `horizontalSpan`, `blockCount` and `hasMarker`. Constructors/native override methods on the generator implementation are not extension points. Register a decoded modular definition via a datapack before selecting its holder. See [template rules and markers](https://github.com/GWSheridan/Worlds-Unwritten/wiki/Structure-Library) and [cross-dimension examples](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/cross-dimension-structures).
+Supported template data: `NativeTemplate`/`Cell`, `TemplateRules`, `TemplatePlacement`; `ModularStructure` supports `CODEC`, `validateTemplates`, `horizontalSpan`, `blockCount` and `hasMarker`. Constructors/native override methods on the generator implementation are not extension points. Register a decoded modular definition via a datapack before selecting its holder. See [template rules and markers](Structure-Library.md) and [cross-dimension examples](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/cross-dimension-structures).
 
 ## Features and blocks
 
@@ -52,7 +56,7 @@ This is available on managed solid terrain. Void/Skyblock reject natural feature
 
 Each native type ID has one adapter provider; duplicate registrations fail through the registry. Coordinate shared adapters rather than replacing providers after registration.
 
-The engine seeds each selection from the world seed, chunk, feature ID and selection index. Filters apply to the **native origin**, not every write performed by native code. Use the existing [rule engine](https://github.com/GWSheridan/Worlds-Unwritten/wiki/World-Generation-Rules) fixed actions when every block must obey strict height/biome/region filters. Reordering native selections changes their seed and is a generation change. Native features run after fixed decorations and before native structures. Empty native selections retain the original generation path.
+The engine seeds each selection from the world seed, chunk, feature ID and selection index. Filters apply to the **native origin**, not every write performed by native code. Use the existing [rule engine](World-Generation-Rules.md) fixed actions when every block must obey strict height/biome/region filters. Reordering native selections changes their seed and is a generation change. Native features run after fixed decorations and before native structures. Empty native selections retain the original generation path.
 
 The built-in native adapter accepts constant `SimpleBlockFeature` configurations only: one stable full block, no scheduled ticks, no block entity, fluid, random tick or falling block. Other native types require an adapter. `BlockCompatibility.TERRAIN_CODEC` parses registered block states, including modded IDs and properties. `terrain(state)` checks full-solid terrain capability; `feature(state)` additionally rejects falling blocks. These checks do not certify arbitrary mod code. Template blocks use the separate template/metadata rules.
 
@@ -80,7 +84,7 @@ New native extension worlds pin selected adapter IDs/versions/work costs, featur
 
 ## External consumer and verification
 
-[The separate fixture project](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/api-fixture) compiles against the shipped JAR and supplies a dimension adapter, custom block, native feature and structure codec. It exercises template/marker decoding, preset validation, environment/spawn persistence, permissions and thread guards. No fixture classes or resources are included in the production JAR. Use matching providers and retain their declared adapter versions. See [Installation](https://github.com/GWSheridan/Worlds-Unwritten/wiki/Installation#compatibility) for compatibility requirements.
+[The separate fixture project](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/api-fixture) compiles against the shipped JAR and supplies a dimension adapter, custom block, native feature and structure codec. It exercises template/marker decoding, preset validation, environment/spawn persistence, permissions and thread guards. No fixture classes or resources are included in the production JAR. Use matching providers and retain their declared adapter versions. See [Installation](Installation.md#compatibility) for compatibility requirements.
 
 ## Dimension adapters
 
@@ -88,7 +92,7 @@ Worlds Unwritten reads dimensions from the active world preset and Minecraft's `
 
 ## Register an adapter
 
-Compile against Worlds Unwritten 1.5.0 and call `WorldsUnwrittenApi.requireVersion(1)`. Existing adapters continue to offer the modes they declare. On both physical sides, register a `DimensionAdapter` with NeoForge `DeferredRegister` during your mod's constructor. Use the exact dimension registry ID. The [public API contract](https://github.com/GWSheridan/Worlds-Unwritten/wiki/Public-API) also covers structures, features, blocks, spawning, environments and presets.
+Compile against Worlds Unwritten 1.5.0 and call `WorldsUnwrittenApi.requireVersion(1)`. Existing adapters continue to offer the modes they declare. On both physical sides, register a `DimensionAdapter` with NeoForge `DeferredRegister` during your mod's constructor. Use the exact dimension registry ID. The [public API contract](Public-API.md) also covers structures, features, blocks, spawning, environments and presets.
 
 ```java
 var adapters = DeferredRegister.create(DimensionAdapterRegistry.KEY, "examplemod");
@@ -149,7 +153,7 @@ API 1 retains existing constructors and method signatures. `RegionalTerrain.Zone
 
 `ContentProfile.StructureRule` adds optional `StructureDistricts.Member` data: group, exclusion family, weight, minimum distance and optional region. The three-argument constructor remains available. District content explicitly encodes schema version 2; content without districts retains version 1. The placement implementation remains internal. Providers should supply valid modular definitions and let the generation engine enforce ownership and strict cell limits.
 
-`BundleManifest` retains its ordinary constructor and adds optional `PresetInheritance`. `PresetApi.derive(source, parent, release, expectedSha, child, childRelease)` resolves a saved parent once and validates its archive hash. `PresetApi.override(source, draft, pointer, value, remove)` returns a validated detached child; it does not save or replace active world generation. Both enforce the server thread and administrator permission. Save the result through `PresetApi.save` under a new revision. Inherited metadata uses bundle format 2; ordinary API 1 manifests retain format 1. See [Preset Studio](https://github.com/GWSheridan/Worlds-Unwritten/wiki/Preset-Studio) for inherited policy restrictions and bounds.
+`BundleManifest` retains its ordinary constructor and adds optional `PresetInheritance`. `PresetApi.derive(source, parent, release, expectedSha, child, childRelease)` resolves a saved parent once and validates its archive hash. `PresetApi.override(source, draft, pointer, value, remove)` returns a validated detached child; it does not save or replace active world generation. Both enforce the server thread and administrator permission. Save the result through `PresetApi.save` under a new revision. Inherited metadata uses bundle format 2; ordinary API 1 manifests retain format 1. See [Preset Studio](Preset-Studio.md) for inherited policy restrictions and bounds.
 
 `PlacementAnchor.CODEC` describes explicit version-1 surface, seabed or fixed-height placement. Modular definitions may include optional `placement`; omission retains the legacy seabed behavior. `air_or_water` collision is explicit and does not permit lava, waterlogged solids or containers. `ProceduralPool.withPorts` selects pool format 3 when vertical ports are added; formats 1 and 2 keep their algorithms and constructor contracts. New inputs must be validated before export.
 
@@ -165,7 +169,7 @@ Dimension adapters must include `TerrainMode.CELLULAR` in their advertised modes
 
 `CellProgressionApi.VERSION` is 1. Call `CellProgressionApi.signal(territoryLevel, player, signalId)` on the server thread after verifying a quest reward. The overload taking only a player targets the current dimension. The call returns newly completed objective IDs; repeated signals pay once per saved territory. All rewards and prerequisites come from the immutable preset. It cannot regenerate arbitrary player chunks.
 
-These additions require Worlds Unwritten 2.0.0 or newer. Declare that minimum mod version as well as requiring API 1. See [Cell Worlds](https://github.com/GWSheridan/Worlds-Unwritten/wiki/Cell-Worlds) for configuration limits and administration.
+These additions require Worlds Unwritten 2.0.0 or newer. Declare that minimum mod version as well as requiring API 1. See [Cell Worlds](Cell-Worlds.md) for configuration limits and administration.
 
 ## Version 2.0 migration
 
