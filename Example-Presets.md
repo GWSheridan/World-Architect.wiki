@@ -1,6 +1,9 @@
 # Example presets
 
-Examples ship in the complete ZIP and the [source repository](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples). Read each example's README for its preset ID, dependencies and server properties. Use a separate new world; existing worlds do not adopt revised examples automatically.
+Examples ship in the complete ZIP and the [source repository](https://github.com/GWSheridan/Worlds-Unwritten/tree/main/examples). Read each example's README for its preset ID, dependencies and server properties. Use a separate new world; existing worlds do not adopt revised examples automatically.
+
+- [Skyblock Workshop](https://github.com/GWSheridan/Worlds-Unwritten/tree/main/examples/modpack-builder) has two custom islands and lets players choose their own start.
+- [One Chunk Expedition](https://github.com/GWSheridan/Worlds-Unwritten/tree/main/examples/campaigns) branches through crafting, timber delivery and exploration to a native End.
 
 - [pure-sand](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/pure-sand)
 - [universal-dimensions](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/universal-dimensions)
@@ -22,7 +25,7 @@ Install datapack examples with their `pack.mcmeta` and `data/` tree. Keep bundle
 
 The [creator starters](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/creator-starters) provide four unlocked 1.7.0 bundles, with original non-target dimensions. The Studio examples include 1.7.0 partial/full releases; the older ZIPs remain available for existing saves.
 
-The [Assembly Studio example](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/assembly-studio) shows two transformed modules on flat stone. See [Assembly Studio](https://github.com/GWSheridan/Worlds-Unwritten/wiki/Assembly-Studio) before replacing its templates.
+The [Assembly Studio example](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/assembly-studio) shows two transformed modules on flat stone. See [Assembly Studio](Assembly-Studio.md) before replacing its templates.
 
 Version 1.3 adds [regional terrain](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/regional-terrain) and [procedural pools](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/procedural-pools). Both contain readable source definitions beside their bundles.
 
@@ -36,7 +39,7 @@ The 1.7.0 release contains 23 bundles. It adds [corridor regions](https://github
 
 For 1.8, use the four [Modpack Builder packs](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/modpack-builder): shared Classic, player choice, scoreboard teams and mixed dimensions. Earlier unchanged examples retain their published versions and work with 1.8.
 
-For 1.9, the [cell-world examples](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/cell-worlds) provide Hex Continents, Hex Skyblock, Expanding One Chunk, Resource Archipelago, Biome Mosaic and Underground Start. Each includes an unlocked bundle and editable datapack resources. The [cell-world guide](https://github.com/GWSheridan/Worlds-Unwritten/wiki/Cell-Worlds) explains objectives, islands and server behaviour.
+For 1.9, the [cell-world examples](https://github.com/GWSheridan/Worlds-Unwritten/tree/v2.1.0/examples/cell-worlds) provide Hex Continents, Hex Skyblock, Expanding One Chunk, Resource Archipelago, Biome Mosaic and Underground Start. Each includes an unlocked bundle and editable datapack resources. The [cell-world guide](Cell-Worlds.md) explains objectives, islands and server behaviour.
 
 Versioned bundle ZIPs published before 2.0 retain their original `worldarchitect` resource IDs and archive bytes. The editable source trees use `worldsunwritten` IDs. When installing an older ZIP, use its manifest rather than copying an ID from the editable source. Both formats are supported; keep the original ZIP with any world created from it.
 

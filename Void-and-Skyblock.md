@@ -6,7 +6,7 @@ For a new pack, open **Customize → Builder** and choose a Skyblock starter. Th
 
 Open **Edit island catalog → a type → Open Island Studio** to import a vanilla `.nbt`, Sponge v3 `.schem` or saved `.island.json`, capture an authoring build, or choose a Structure Library template. Rich islands fit 64 blocks per side and 65,536 occupied cells. They support registered block states, contained fluids, waterlogged blocks, supported gravity blocks, signs, banners and explicit chest/barrel contents. Machine block entities, entities, active portals and privileged blocks are rejected. Ordinary library and assembly templates retain their existing 32-block budget.
 
-![Island Studio using Minecraft block models](https://raw.githubusercontent.com/wiki/GWSheridan/Worlds-Unwritten/images/island-studio.png)
+![Island Studio using Minecraft block models](images/island-studio.png)
 
 The 3D preview uses Minecraft's resource-pack block models. Large views use a bounded model sample. **Slice view** displays each exact cell, including liquids; select an air cell there to add or move a spawn marker. A spawn marker needs a safe floor and two air cells inside the saved bounds. Rotate, mirror and palette changes validate the complete island before applying.
 
@@ -88,6 +88,12 @@ Enable player block breaking, placement, and selected container protection indep
 Chests, trapped chests, and barrels are the default protected container types. Container protection also covers breaking those blocks. Both halves of a connected double chest must be accessible. The server checks open-container clicks again so a change of ownership or team membership can revoke an existing session, including a session opened before container protection was enabled. Set any flag to `false` to disable it. The `shared` flag applies the enabled protections to island 0. These controls govern player actions; they do not claim islands against automation or environmental damage.
 
 Administration settings live in `data/worldsunwritten-administration-v1.dat`. Include that file and the island ledger in backups. The normal save records whether administration settings are required and rejects a missing file on reopening. Team reservations use allocation format 2 in the existing `worldsunwritten-islands-v1.dat` file. Versions without team-allocation support cannot open worlds using teams. The server continues to read earlier allocation files.
+
+## Island Workshop
+
+In Builder, go to **Islands → Island Workshop**. Use the name above each preview to choose an island from the catalog. **Supplies and spawn** lists the saved marker and container contents. It also flags containers that have a blocked lid or lack a simple walking route from spawn. **Play preview** opens world creation with the selected island in a fresh void save. Delete the preview through the Singleplayer world list when you finish.
+
+To add a custom build, import a template or schematic through Island Studio. Choose a spawn marker with solid footing and room above it. Use **Import as island type** on the catalog to add the saved build. Review any imported inventories before including them in the pack.
 
 ## Dedicated server presets
 
